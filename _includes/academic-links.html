@@ -1,0 +1,9 @@
+{% assign person = site.author %}
+<div class="profiles" aria-label="Contact and profiles">
+  <a class="action primary" href="mailto:{{ person.email }}"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email</a>
+  <a class="action" href="{{ person.googlescholar | escape }}"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i>Google Scholar</a>
+  <a class="action" href="{{ person.orcid }}"><i class="fa-brands fa-orcid" aria-hidden="true"></i>ORCID</a>
+  <a class="action" href="https://github.com/{{ person.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a>
+  <a class="action" href="https://www.linkedin.com/in/{{ person.linkedin }}/"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+  <a class="action" href="{{ person.cv | relative_url }}"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i>CV</a>
+</div>

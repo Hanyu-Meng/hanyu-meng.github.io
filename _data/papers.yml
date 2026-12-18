@@ -1,0 +1,504 @@
+---
+- id: foa-journal
+  title: A unified deep learning framework for estimating acoustic context parameters from first order ambisonic speech recordings
+  authors:
+  - H. Meng
+  - J. Breebaart
+  - J. Stoddard
+  - V. Sethu
+  - E. Ambikairajah
+  venue: Journal on Audio, Speech, and Music Processing
+  tag: JASM 2026
+  year: 2026
+  summary: Spatial cues in first-order ambisonic speech help estimate room geometry, source orientation, reverberation and clarity.
+  links:
+    Paper: https://link.springer.com/article/10.1186/s13636-025-00443-0
+    DOI: https://doi.org/10.1186/s13636-025-00443-0
+    Code: https://github.com/Hanyu-Meng/FOA_Acoustic_Contexts_Estimation
+  bibtex: |-
+    @article{meng2026foajournal,
+      title = {{A unified deep learning framework for estimating acoustic context parameters from first order ambisonic speech recordings}},
+      author = {Hanyu Meng and Jeroen Breebaart and Jeremy Stoddard and Vidhyasaharan Sethu and Eliathamby Ambikairajah},
+      journal = {Journal on Audio, Speech, and Music Processing},
+      year = {2026},
+      volume = {2026},
+      number = {1},
+      pages = {13},
+      doi = {10.1186/s13636-025-00443-0},
+      url = {https://link.springer.com/article/10.1186/s13636-025-00443-0}
+    }
+  type: published
+  image: foa-journal.webp
+  alt: Side-by-side diagrams distinguish direction of arrival at the microphone from the direction the talker faces.
+- id: fingerprint
+  title: Variable-Length Audio Fingerprinting
+  authors:
+  - H. Chen
+  - H. Meng
+  - H. Zeng
+  - R. Rossi
+  - L. Lu
+  - J. Kimball
+  venue: Proceedings of the 34th ACM International Conference on Multimedia
+  tag: ACM MM 2026
+  year: 2026
+  summary: Variable-length fingerprints let a retrieval system recognise distorted recordings without splitting every query into fixed-duration segments.
+  links:
+    Paper: https://dl.acm.org/doi/10.1145/3767308.3836142
+    arXiv: https://arxiv.org/abs/2603.23947
+    DOI: https://doi.org/10.1145/3767308.3836142
+  bibtex: |-
+    @inproceedings{chen2026fingerprint,
+      title = {{Variable-Length Audio Fingerprinting}},
+      author = {Hongjie Chen and Hanyu Meng and Huimin Zeng and Ryan Rossi and Lie Lu and Joshua Kimball},
+      booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+      year = {2026},
+      pages = {419--427},
+      publisher = {ACM},
+      doi = {10.1145/3767308.3836142},
+      url = {https://dl.acm.org/doi/10.1145/3767308.3836142}
+    }
+  type: published
+  image: fingerprint.webp
+  alt: The variable-length audio fingerprinting network with attention blocks, pooling and a normalized fingerprint.
+- id: biear
+  title: 'BiEAR: A Human Auditory-Inspired Adaptive Binaural Front-end for Multi-Speaker Localisation and Distance Estimation'
+  authors:
+  - H. Meng
+  - E. Ambikairajah
+  - V. Sethu
+  - Q. Zhang
+  - H. Li
+  venue: Proceedings of Interspeech 2026
+  tag: Interspeech 2026
+  year: 2026
+  summary: BiEAR adapts its binaural filters to locate multiple speakers and estimate their distances in unfamiliar rooms.
+  links:
+    Paper: https://www.isca-archive.org/interspeech_2026/meng26c_interspeech.html
+    arXiv: https://arxiv.org/abs/2606.06795
+    DOI: https://doi.org/10.21437/Interspeech.2026-1618
+    Code: https://github.com/Hanyu-Meng/BiEAR
+  bibtex: |-
+    @inproceedings{meng2026biear,
+      title = {{BiEAR: A Human Auditory-Inspired Adaptive Binaural Front-end for Multi-Speaker Localisation and Distance Estimation}},
+      author = {Hanyu Meng and Eliathamby Ambikairajah and Vidhyasaharan Sethu and Qiquan Zhang and Haizhou Li},
+      booktitle = {Proceedings of Interspeech 2026},
+      year = {2026},
+      pages = {702--707},
+      publisher = {ISCA},
+      doi = {10.21437/Interspeech.2026-1618},
+      url = {https://www.isca-archive.org/interspeech_2026/meng26c_interspeech.html}
+    }
+  type: published
+  image: biear.webp
+  alt: Left and right ear signals pass through binaural auditory pathways to support spatial localization.
+- id: velocity
+  title: 'Beyond Piano: Cross-Instrument MIDI Velocity Estimation via Differentiable SoundFont Proxies'
+  authors:
+  - Z. He
+  - H. Meng
+  - D. D. Huang
+  - R. Togneri
+  venue: Proceedings of the 27th International Society for Music Information Retrieval Conference
+  tag: ISMIR 2026
+  year: 2026
+  summary: Differentiable SoundFont proxies adapt a piano-trained MIDI velocity estimator to guitar using note-level loudness cues.
+  links:
+    Paper: https://archives.ismir.net/ismir2026/paper/000129.pdf
+    arXiv: https://arxiv.org/abs/2608.08985
+    Code: https://github.com/zhanh-he/sfproxy-velocity-estimation
+  bibtex: |-
+    @inproceedings{he2026velocity,
+      title = {{Beyond Piano: Cross-Instrument MIDI Velocity Estimation via Differentiable SoundFont Proxies}},
+      author = {Zhanhong He and Hanyu Meng and David (Defeng) Huang and Roberto Togneri},
+      booktitle = {Proceedings of the 27th International Society for Music Information Retrieval Conference},
+      year = {2026},
+      pages = {1096--1103},
+      url = {https://archives.ismir.net/ismir2026/paper/000129.pdf}
+    }
+  type: published
+  image: velocity.webp
+  alt: VeloEst learns MIDI velocities from piano recordings and adapts to other instruments using audio or loudness supervision.
+- id: pawchorale
+  title: 'PawChorale: A Scalable Synthetic Dataset for Part-Aware Choral Transcription and Separation'
+  authors:
+  - H. Meng
+  - Z. He
+  - K. Li
+  - Y. Ju
+  venue: Late-Breaking/Demo Session at the 27th International Society for Music Information Retrieval Conference
+  tag: ISMIR 2026 · Late-Breaking/Demo
+  year: 2026
+  summary: PawChorale pairs synthetic recordings of 200 choral works with isolated vocal parts and aligned MIDI tracks.
+  links:
+    Paper: https://ismir2026program.ismir.net/lbd_587.html
+    Demo: https://pawchorale.github.io/
+    Dataset: https://doi.org/10.5281/zenodo.21777038
+  bibtex: |-
+    @inproceedings{meng2026pawchorale,
+      title = {{PawChorale: A Scalable Synthetic Dataset for Part-Aware Choral Transcription and Separation}},
+      author = {Hanyu Meng and Zhanhong He and Kaifeng Li and Yaolong Ju},
+      booktitle = {Late-Breaking/Demo Session at the 27th International Society for Music Information Retrieval Conference},
+      year = {2026},
+      url = {https://ismir2026program.ismir.net/lbd_587.html}
+    }
+  type: published
+  image: pawchorale.webp
+  alt: A mixed choral recording is transcribed into separate soprano, alto, tenor and bass parts.
+- id: matchcut
+  title: 'Auto-MatchCut: An Audio-Visual Retrieval Framework for Seamless Match Cutting'
+  authors:
+  - H. Chen
+  - H. Meng
+  - G. Bhattacharya
+  - L. Lu
+  - J. Kimball
+  - R. Rossi
+  venue: IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  tag: ICASSP 2026
+  year: 2026
+  summary: A training-free retrieval system combines audio and visual similarity to find shots that cut smoothly from a reference clip.
+  links:
+    Paper: https://ieeexplore.ieee.org/document/11460464/
+    DOI: https://doi.org/10.1109/ICASSP55912.2026.11460464
+    Demo: https://automatchcut.github.io/automatchcut/
+  bibtex: |-
+    @inproceedings{chen2026matchcut,
+      title = {{Auto-MatchCut: An Audio-Visual Retrieval Framework for Seamless Match Cutting}},
+      author = {Hongjie Chen and Hanyu Meng and Gautam Bhattacharya and Lie Lu and Josh Kimball and Ryan Rossi},
+      booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      year = {2026},
+      pages = {8607--8611},
+      publisher = {IEEE},
+      doi = {10.1109/ICASSP55912.2026.11460464},
+      url = {https://ieeexplore.ieee.org/document/11460464/}
+    }
+  type: published
+  image: matchcut.webp
+  alt: Auto-MatchCut encodes candidate videos, retrieves a matching segment and joins the selected shots at an audiovisual cut point.
+- id: apcen
+  title: Adaptive Per-Channel Energy Normalization Front-End for Robust Audio Signal Processing
+  authors:
+  - H. Meng
+  - V. Sethu
+  - E. Ambikairajah
+  - Q. Zhang
+  - H. Li
+  venue: IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  tag: ICASSP 2026
+  year: 2026
+  summary: A feedback controller uses current and past subband energies to adapt compression as the acoustic scene changes.
+  links:
+    Paper: https://ieeexplore.ieee.org/document/11461899/
+    arXiv: https://arxiv.org/abs/2510.18206
+    DOI: https://doi.org/10.1109/ICASSP55912.2026.11461899
+    Code: https://github.com/Hanyu-Meng/LEAF-APCEN
+  bibtex: |-
+    @inproceedings{meng2026apcen,
+      title = {{Adaptive Per-Channel Energy Normalization Front-End for Robust Audio Signal Processing}},
+      author = {Hanyu Meng and Vidhyasaharan Sethu and Eliathamby Ambikairajah and Qiquan Zhang and Haizhou Li},
+      booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      year = {2026},
+      pages = {14757--14761},
+      publisher = {IEEE},
+      doi = {10.1109/ICASSP55912.2026.11461899},
+      url = {https://ieeexplore.ieee.org/document/11461899/}
+    }
+  type: published
+  image: apcen.webp
+  alt: A fixed set of learned front-end parameters is compared with adaptive parameters driven by a controller.
+- id: piano
+  title: Joint Estimation of Piano Dynamics and Metrical Structure with a Multi-Task Multi-Scale Network
+  authors:
+  - Z. He
+  - H. Meng
+  - D. D. Huang
+  - R. Togneri
+  venue: IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  tag: ICASSP 2026
+  year: 2026
+  summary: A shared network estimates piano dynamics, changes in dynamics, beats and downbeats from a perceptual loudness representation.
+  links:
+    Paper: https://ieeexplore.ieee.org/document/11460839/
+    arXiv: https://arxiv.org/abs/2510.18190
+    DOI: https://doi.org/10.1109/ICASSP55912.2026.11460839
+    Code: https://github.com/zhanh-he/piano-dynamic-estimation
+  bibtex: |-
+    @inproceedings{he2026piano,
+      title = {{Joint Estimation of Piano Dynamics and Metrical Structure with a Multi-Task Multi-Scale Network}},
+      author = {Zhanhong He and Hanyu Meng and Defeng David Huang and Roberto Togneri},
+      booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      year = {2026},
+      pages = {14607--14611},
+      publisher = {IEEE},
+      doi = {10.1109/ICASSP55912.2026.11460839},
+      url = {https://ieeexplore.ieee.org/document/11460839/}
+    }
+  type: published
+  image: piano.webp
+  alt: A piano recording, loudness curve and beat positions are aligned with dynamic markings in a musical score.
+- id: foa
+  title: Blind Estimation of Sub-band Acoustic Parameters from Ambisonics Recordings using Spectro-Spatial Covariance Features
+  authors:
+  - H. Meng
+  - J. Breebaart
+  - J. Stoddard
+  - V. Sethu
+  - E. Ambikairajah
+  venue: IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+  tag: ICASSP 2025
+  year: 2025
+  summary: Spectral and spatial covariance features estimate reverberation time, direct-to-reverberant ratio and clarity across ten frequency bands.
+  links:
+    Paper: https://ieeexplore.ieee.org/document/10887842/
+    arXiv: https://arxiv.org/abs/2411.03172
+    DOI: https://doi.org/10.1109/ICASSP49660.2025.10887842
+    Code: https://github.com/Hanyu-Meng/FOA_Acoustic_Contexts_Estimation
+  bibtex: |-
+    @inproceedings{meng2025foa,
+      title = {{Blind Estimation of Sub-band Acoustic Parameters from Ambisonics Recordings using Spectro-Spatial Covariance Features}},
+      author = {Hanyu Meng and Jeroen Breebaart and Jeremy Stoddard and Vidhyasaharan Sethu and Eliathamby Ambikairajah},
+      booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      year = {2025},
+      pages = {1--5},
+      publisher = {IEEE},
+      doi = {10.1109/ICASSP49660.2025.10887842},
+      url = {https://ieeexplore.ieee.org/document/10887842/}
+    }
+  type: published
+  image: foa.webp
+  alt: Three neural network designs estimate acoustic parameters using ambisonic speech and spatial covariance features.
+- id: binaural
+  title: Binaural Selective Attention Model for Target Speaker Extraction
+  authors:
+  - H. Meng
+  - Q. Zhang
+  - X. Zhang
+  - V. Sethu
+  - E. Ambikairajah
+  venue: Proceedings of Interspeech 2024
+  tag: Interspeech 2024
+  year: 2024
+  summary: A selective attention mechanism uses a target speaker embedding to guide extraction from binaural recordings.
+  links:
+    Paper: https://www.isca-archive.org/interspeech_2024/meng24b_interspeech.html
+    arXiv: https://arxiv.org/abs/2406.12236
+    DOI: https://doi.org/10.21437/Interspeech.2024-683
+  bibtex: |-
+    @inproceedings{meng2024binaural,
+      title = {{Binaural Selective Attention Model for Target Speaker Extraction}},
+      author = {Hanyu Meng and Qiquan Zhang and Xiangyu Zhang and Vidhyasaharan Sethu and Eliathamby Ambikairajah},
+      booktitle = {Proceedings of Interspeech 2024},
+      year = {2024},
+      pages = {4323--4327},
+      publisher = {ISCA},
+      doi = {10.21437/Interspeech.2024-683},
+      url = {https://www.isca-archive.org/interspeech_2024/meng24b_interspeech.html}
+    }
+  type: published
+  image: binaural.webp
+  alt: An illustration of binaural and monaural listening and selective attention to a target speaker.
+- id: wavelet
+  title: 'Speaking in Wavelet Domain: A Simple and Efficient Approach to Speed up Speech Diffusion Model'
+  authors:
+  - X. Zhang
+  - D. Liu
+  - H. Liu
+  - Q. Zhang
+  - H. Meng
+  - L. P. Garcia
+  - E. S. Chng
+  - L. Yao
+  venue: Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing
+  tag: EMNLP 2024
+  year: 2024
+  summary: Generating speech in the wavelet domain doubled training and inference speed in the reported diffusion experiments.
+  links:
+    Paper: https://aclanthology.org/2024.emnlp-main.9/
+    arXiv: https://arxiv.org/abs/2402.10642
+    DOI: https://doi.org/10.18653/v1/2024.emnlp-main.9
+  bibtex: |-
+    @inproceedings{zhang2024wavelet,
+      title = {{Speaking in Wavelet Domain: A Simple and Efficient Approach to Speed up Speech Diffusion Model}},
+      author = {Xiangyu Zhang and Daijiao Liu and Hexin Liu and Qiquan Zhang and Hanyu Meng and Leibny Paola Garcia and Eng Siong Chng and Lina Yao},
+      booktitle = {Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing},
+      year = {2024},
+      pages = {159--171},
+      publisher = {Association for Computational Linguistics},
+      editor = {Yaser Al-Onaizan and Mohit Bansal and Yun-Nung Chen},
+      doi = {10.18653/v1/2024.emnlp-main.9},
+      url = {https://aclanthology.org/2024.emnlp-main.9/}
+    }
+  type: published
+  image: wavelet.webp
+  alt: Wavelet decomposition, low-frequency voice enhancement and inverse reconstruction in a speech diffusion model.
+- id: leaf
+  title: What is Learnt by the LEArnable Front-end (LEAF)? Adapting Per-Channel Energy Normalisation (PCEN) to Noisy Conditions
+  authors:
+  - H. Meng
+  - V. Sethu
+  - E. Ambikairajah
+  venue: Proceedings of Interspeech 2023
+  tag: Interspeech 2023
+  year: 2023
+  summary: Across three speech tasks, per-channel energy normalisation accounted for most of the adaptation in LEAF.
+  links:
+    Paper: https://www.isca-archive.org/interspeech_2023/meng23c_interspeech.html
+    arXiv: https://arxiv.org/abs/2404.06702
+    DOI: https://doi.org/10.21437/Interspeech.2023-1617
+    Code: https://github.com/Hanyu-Meng/Adapting-LEAF
+  bibtex: |-
+    @inproceedings{meng2023leaf,
+      title = {{What is Learnt by the LEArnable Front-end (LEAF)? Adapting Per-Channel Energy Normalisation (PCEN) to Noisy Conditions}},
+      author = {Hanyu Meng and Vidhyasaharan Sethu and Eliathamby Ambikairajah},
+      booktitle = {Proceedings of Interspeech 2023},
+      year = {2023},
+      pages = {2898--2902},
+      publisher = {ISCA},
+      doi = {10.21437/Interspeech.2023-1617},
+      url = {https://www.isca-archive.org/interspeech_2023/meng23c_interspeech.html}
+    }
+  type: published
+  image: leaf.webp
+  alt: The LEAF front end filters a speech frame, pools channel energies and applies compression.
+- id: grounding
+  title: Speaker-Consistent Grounding for Confusion-Resilient LLM-Based Target Speech Extraction
+  authors:
+  - H. Meng
+  - H. Shi
+  - Z. He
+  - Q. Zhang
+  - Y. Xiao
+  - S. Cho
+  - H. Lou
+  - H. Li
+  venue: arXiv preprint arXiv:2611.06297
+  tag: Preprint · arXiv 2026
+  year: 2026
+  summary: Selecting consistent speaker evidence reduced wrong-speaker extraction on clean Libri2Mix mixtures from 6.87% to 0.75%.
+  links:
+    arXiv: https://arxiv.org/abs/2611.06297
+    DOI: https://doi.org/10.48550/arXiv.2611.06297
+    Code: https://github.com/Hanyu-Meng/LLM-TSE-Grounding
+    Demo: https://hanyu-meng.github.io/LLM-TSE-Grounding-Demo/
+  bibtex: |-
+    @misc{meng2026grounding,
+      title = {{Speaker-Consistent Grounding for Confusion-Resilient LLM-Based Target Speech Extraction}},
+      author = {Hanyu Meng and Hao Shi and Zhanhong He and Qiquan Zhang and Yang Xiao and Sungwoo Cho and Haowei Lou and Haizhou Li},
+      year = {2026},
+      eprint = {2611.06297},
+      archivePrefix = {arXiv},
+      doi = {10.48550/arXiv.2611.06297},
+      url = {https://arxiv.org/abs/2611.06297}
+    }
+  type: preprint
+  image: grounding.webp
+  alt: Candidate target signals are selected for speaker consistency and used for language-model grounding and extraction.
+- id: choral
+  title: Toward Part-Aware Choral Transcription with singing voice assignment
+  authors:
+  - H. Meng
+  - Z. He
+  - Z. Guo
+  - Y. Ju
+  venue: arXiv preprint arXiv:2610.09861
+  tag: Preprint · arXiv 2026
+  year: 2026
+  summary: PawCT identifies active vocal parts and transcribes a separate note track for each part from a mixed choir recording.
+  links:
+    arXiv: https://arxiv.org/abs/2610.09861
+    DOI: https://doi.org/10.48550/arXiv.2610.09861
+    Demo: https://hanyu-meng.github.io/Paw_Choral_AMT_Demo/
+  bibtex: |-
+    @misc{meng2026choral,
+      title = {{Toward Part-Aware Choral Transcription with singing voice assignment}},
+      author = {Hanyu Meng and Zhanhong He and Zixun Guo and Yaolong Ju},
+      year = {2026},
+      eprint = {2610.09861},
+      archivePrefix = {arXiv},
+      doi = {10.48550/arXiv.2610.09861},
+      url = {https://arxiv.org/abs/2610.09861}
+    }
+  type: preprint
+  image: choral.webp
+  alt: Joint part-aware choral transcription is compared with part-agnostic transcription followed by voice assignment.
+- id: casm
+  title: 'CASM: Context-Aware Semi-Markov Post-Processor for Beat Tracking'
+  authors:
+  - Z. He
+  - H. Meng
+  - Y. Ju
+  venue: arXiv preprint arXiv:2610.09318
+  tag: Preprint · arXiv 2026
+  year: 2026
+  summary: A semi-Markov decoder uses local rhythm cues to resolve tempo ambiguities without retraining the beat tracker.
+  links:
+    arXiv: https://arxiv.org/abs/2610.09318
+    DOI: https://doi.org/10.48550/arXiv.2610.09318
+    Code: https://github.com/zhanh-he/casm-beat-tracking
+    Demo: https://zhanh-he.github.io/casm-beat-tracking/
+  bibtex: |-
+    @misc{he2026casm,
+      title = {{CASM: Context-Aware Semi-Markov Post-Processor for Beat Tracking}},
+      author = {Zhanhong He and Hanyu Meng and Yaolong Ju},
+      year = {2026},
+      eprint = {2610.09318},
+      archivePrefix = {arXiv},
+      doi = {10.48550/arXiv.2610.09318},
+      url = {https://arxiv.org/abs/2610.09318}
+    }
+  type: preprint
+  image: casm.webp
+  alt: CASM adjusts the strength of temporal regularization for clear and ambiguous beat patterns.
+- id: intent
+  title: 'When Intent Arrives Late: A Benchmark for Full-Duplex Speech Models under Delayed Intent Revelation'
+  authors:
+  - Y. Xiao
+  - T. Peng
+  - H. Meng
+  - T. Dang
+  venue: arXiv preprint arXiv:2610.00272
+  tag: Preprint · arXiv 2026
+  year: 2026
+  summary: LateIntent-Bench tests how full-duplex speech models respond when the same opening words lead to benign or harmful requests.
+  links:
+    arXiv: https://arxiv.org/abs/2610.00272
+    DOI: https://doi.org/10.48550/arXiv.2610.00272
+  bibtex: |-
+    @misc{xiao2026intent,
+      title = {{When Intent Arrives Late: A Benchmark for Full-Duplex Speech Models under Delayed Intent Revelation}},
+      author = {Yang Xiao and Tianyi Peng and Hanyu Meng and Ting Dang},
+      year = {2026},
+      eprint = {2610.00272},
+      archivePrefix = {arXiv},
+      doi = {10.48550/arXiv.2610.00272},
+      url = {https://arxiv.org/abs/2610.00272}
+    }
+  type: preprint
+  image: intent.webp
+  alt: A conversation timeline contrasts a turn-based assistant with a full-duplex assistant that replies before the user reveals their intent.
+- id: thesis
+  title: Bio-Inspired Adaptive Audio Front-Ends for Robust Machine Hearing
+  authors:
+  - H. Meng
+  venue: University of New South Wales, Sydney
+  tag: Ph.D. Thesis · 2026
+  year: 2026
+  summary: This thesis investigates how adaptive compression, binaural filtering and spatial representations support machine hearing in changing acoustic environments.
+  links:
+    Zenodo PDF: https://zenodo.org/records/25384185/files/Hanyu_Meng_PhD_Thesis_2026_compressed.pdf
+    Zenodo: https://zenodo.org/records/25384185
+    DOI: https://doi.org/10.26190/unsworks/32649
+    UNSWorks: https://unsworks.unsw.edu.au/entities/publication/0585ff58-af36-40ef-bac0-ef2436438bb4
+  bibtex: |-
+    @phdthesis{meng2026thesis,
+      title = {{Bio-Inspired Adaptive Audio Front-Ends for Robust Machine Hearing}},
+      author = {Hanyu Meng},
+      school = {University of New South Wales, Sydney},
+      year = {2026},
+      doi = {10.26190/unsworks/32649},
+      url = {https://doi.org/10.26190/unsworks/32649}
+    }
+  type: thesis
+  image: thesis.webp
+  alt: A listener in a busy acoustic scene and a diagram of the human auditory pathways that process binaural cues.

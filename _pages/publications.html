@@ -1,36 +1,41 @@
 ---
-layout: archive
-title: "Publications"
+layout: academic
+title: Publications
 permalink: /publications/
-author_profile: true
+description: Research papers, preprints and doctoral thesis by Hanyu Meng, with figures, code, demos, datasets and BibTeX.
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<div class="page-heading">
+  <a class="back" href="{{ '/' | relative_url }}"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Home</a>
+  <div class="section-title">
+    <h1>Publications</h1>
+    <div class="index-links">
+      <a class="more" href="{{ '/files/publications.bib' | relative_url }}" download>All BibTeX <i class="fa-solid fa-download" aria-hidden="true"></i></a>
+      <a class="more" href="{{ site.author.googlescholar | escape }}">Google Scholar <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</div>
+<div class="filters" role="search" aria-label="Filter publications">
+  <label><span class="sr-only">Search papers by title, author or venue</span><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+    <input type="search" id="search" placeholder="Search by title, author or venue">
+  </label>
+  <select aria-label="Publication year" id="year">
+    <option value="">All years</option>
+    {% assign years = site.data.papers | map: 'year' | uniq | sort | reverse %}
+    {% for year in years %}<option>{{ year }}</option>{% endfor %}
+  </select>
+  <select aria-label="Publication type" id="type">
+    <option value="">All types</option>
+    <option value="published">Published</option>
+    <option value="preprint">Preprints</option>
+    <option value="thesis">Ph.D. thesis</option>
+  </select>
+  <output id="count" aria-live="polite"></output>
+</div>
+<p id="empty" hidden>No matching publications. <button type="button">Clear filters</button></p>
+{% for group in site.data.publication_groups %}
+  <section class="collection" aria-label="{{ group.title }}">
+    <h2>{{ group.title }}</h2>
+    {% assign papers = site.data.papers | where: 'type', group.id %}
+    {% for work in papers %}{% include paper.html paper=work %}{% endfor %}
+  </section>
+{% endfor %}

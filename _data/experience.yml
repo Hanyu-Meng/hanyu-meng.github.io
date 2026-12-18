@@ -1,0 +1,54 @@
+- logo: logitech.svg
+  org: Logitech
+  role: Audio AI & Multimodal R&D
+  location: London, United Kingdom
+  dates: Dec 2026 – Present
+  text: I work on low-latency audio and multimodal processing for video conferencing. My work spans microphone and camera arrays, echo cancellation, beamforming, denoising, dereverberation and target speaker extraction.
+
+- logo: gbu.png
+  org: Great Bay University
+  role: Research Collaborator
+  location: Guangdong, China
+  dates: Feb 2026 – Present
+  text: I develop models that transcribe choral recordings and assign notes to individual voice parts.
+  mentors: Dr Yaolong Ju
+
+- logo: meta.svg
+  org: Meta Reality Labs, Audio Team
+  role: Research Scientist Intern
+  location: Cambridge, United Kingdom
+  dates: Jun 2026 – Dec 2026
+  text: I worked on context-aware, open-ear audio rendering to help people follow conversations through Meta smart glasses.
+  mentors: Dr Jesus M Alvarez and Dr Juan Azcarreta Ortiz
+
+- logo: sony.svg
+  org: Sony Corporation
+  role: R&D Engineer Intern
+  location: Osaki, Tokyo, Japan
+  dates: Jun 2025 – Jul 2025
+  text: I designed a customisable music style transfer interface for Sony’s Sound AI business.
+  mentors: Tomohiro Sawada and Keiichi Taguchi
+
+- logo: sony-csl.svg
+  org: Sony Computer Science Laboratories
+  role: Research Intern
+  location: Tokyo, Japan
+  dates: Jan 2025 – Jun 2025
+  text: I developed a diffusion model for synthesising musical instrument sounds.
+  mentors: Taketo Akama
+
+- logo: dolby.svg
+  org: Dolby Laboratories
+  role: Research Intern
+  location: Sydney, Australia
+  dates: May 2024 – Sep 2024
+  text: I estimated room volume, source orientation, reverberation time, direct-to-reverberant ratio and clarity from ambisonic speech recordings.
+  mentors: Jeroen Breebaart and Jeremy Stoddard
+  papers: [foa, foa-journal]
+
+- logo: iscas.png
+  org: Institute of Software, Chinese Academy of Sciences
+  role: Research Assistant
+  location: Beijing, China
+  dates: Feb 2021 – Jul 2021
+  text: I worked on parallel computing and deep learning for image segmentation to detect faults in industrial vehicles.

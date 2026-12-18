@@ -1,0 +1,17 @@
+---
+layout: academic
+title: Bio-Inspired Adaptive Audio Front-Ends for Robust Machine Hearing
+permalink: /thesis/
+is_thesis: true
+description: Hanyu Meng’s 2026 doctoral thesis at UNSW Sydney explores auditory models for robust machine hearing.
+---
+{% assign work = site.data.papers | where: "id", "thesis" | first %}
+<article class="page-heading dissertation">
+  <a class="back" href="{{ '/publications/' | relative_url }}"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Publications</a>
+  <p class="badge">Ph.D. Thesis · {{ work.year }}</p>
+  <h1>{{ work.title }}</h1>
+  <p class="byline"><strong>{{ site.author.name }}</strong> · {{ work.venue }}</p>
+  <p>{{ work.summary }}</p>
+  {% include paper-actions.html work=work %}
+  <img class="thesis-figure" src="{{ work.image | prepend: '/images/papers/' | relative_url }}" alt="{{ work.alt | escape }}">
+</article>

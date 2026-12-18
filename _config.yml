@@ -6,6 +6,8 @@
 # `jekyll serve -l -H localhost`. If you change this file, please restart the 
 # server process.
 
+locale: en-GB
+title_separator: "·"
 title: "Hanyu Meng"
 name: "Hanyu Meng"
 description: "Audio AI and multimodal researcher at Logitech, London. Ph.D. in Electrical Engineering (Audio Signal Processing), UNSW Sydney."
@@ -20,6 +22,7 @@ author:
   location: "London, United Kingdom"
   employer: "Logitech"
   email: "menghanyu9886@gmail.com"
+  academic_email: "hanyu.meng@unsw.edu.au"
   github: "Hanyu-Meng"
   linkedin: "hanyu-meng"
   googlescholar: "https://scholar.google.com/citations?user=qZWRjmAAAAAJ&hl=zh-CN"
@@ -159,6 +162,22 @@ exclude:
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
+  # Keep the unused theme examples and local authoring tools out of Pages.
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/talks.html
+  - _pages/year-archive.html
+  - CONTRIBUTING.md
+  - docker-compose.yaml
+  - markdown_generator
+  - scripts
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
   - CHANGELOG
   - Capfile
   - config

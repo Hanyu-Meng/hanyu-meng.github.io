@@ -1,0 +1,6 @@
+- id: published
+  title: Journal and conference papers
+- id: preprint
+  title: Preprints
+- id: thesis
+  title: Doctoral thesis
