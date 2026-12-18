@@ -44,7 +44,7 @@ selected: [biear, foa-journal, pawchorale, binaural]
       <div class="position-info">
         <div class="row"><h3>{{ job.org | escape }}</h3><span class="dates">{{ job.dates }}</span></div>
         <p class="subhead"><strong>{{ job.role | escape }}</strong> <span>{{ job.location }}</span></p>
-        <p>{{ job.text }}</p>
+        {% if job.text %}<p>{{ job.text }}</p>{% endif %}
         {% if job.mentors %}<p class="mentor">{% if job.mentors contains ' and ' %}Mentors{% else %}Mentor{% endif %} · {{ job.mentors }}</p>{% endif %}
         {% for id in job.papers %}
           {% assign related = site.data.papers | where: 'id', id | first %}
