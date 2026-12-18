@@ -11,15 +11,16 @@ selected: [biear, foa-journal, pawchorale, binaural]
 <section id="about" class="intro" aria-labelledby="name">
   <div class="identity">
     <h1 id="name">{{ site.author.name }}</h1>
-    <p class="role">{{ site.author.role | escape }} <span>at <strong>{{ site.author.employer }}</strong></span></p>
+    <p class="role">{{ site.author.role | escape | replace: "Multimodal AI", "Multimodal&nbsp;AI" }}</p>
     <p class="where"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{{ site.author.location }}</p>
   </div>
   <div class="portrait">
     <img src="{{ '/images/hanyu-meng.webp' | relative_url }}" alt="Hanyu Meng" width="800" height="808" fetchpriority="high">
   </div>
   <div class="bio">
-    <p>I build bio-inspired models of hearing to help machines locate sounds and follow a speaker in noise. My research spans spatial audio, speech enhancement and target speaker extraction. In music information retrieval, I work on transcribing choral and instrumental performances.</p>
-    <p>I work on audio and multimodal systems for video conferencing at Logitech. I received my Ph.D. in Electrical Engineering (Audio Signal Processing) from <a href="#education">UNSW Sydney</a>.</p>
+    <p>I develop bio-inspired models for spatial audio, speech enhancement and target speaker extraction. With <a href="#biear">BiEAR</a>, we showed that adaptive binaural filters improve speaker localisation in unfamiliar rooms.</p>
+    <p>I co-developed <a href="{{ '/publications/#matchcut' | relative_url }}">Auto-MatchCut</a>, which uses audio and visual cues to find natural transitions between video shots. To support automatic music transcription, we built <a href="#pawchorale">PawChorale</a>, a dataset of 200 choral works with aligned audio and MIDI for each voice part.</p>
+    <p>I hold a Ph.D. in Electrical Engineering (Audio Signal Processing) from <a href="#education">UNSW Sydney</a>.</p>
     {% include academic-links.html %}
   </div>
 </section>
