@@ -19,7 +19,6 @@ selected: [biear, foa-journal, pawchorale, binaural]
   <div class="bio">
     <p>I am a researcher working at the intersection of <strong>audio signal processing</strong>, <strong>multimodal AI</strong> and <strong>music technology</strong>. I received my Ph.D. in Electrical Engineering from <a href="#education">UNSW Sydney</a>, where I developed <a href="{{ '/thesis/' | relative_url }}">bio-inspired models for machine hearing</a>.</p>
     <p>My research focuses on spatial audio, speech enhancement and target speaker extraction. Our <a href="#biear">BiEAR</a> study showed that adaptive binaural filtering improves speaker localisation in previously unseen rooms. I also work on <a href="{{ '/publications/#matchcut' | relative_url }}">audio-visual retrieval</a> and <a href="{{ '/publications/#choral' | relative_url }}">automatic music transcription</a>.</p>
-    <p>I have published <a href="{{ '/publications/' | relative_url }}">five first-author papers</a> across <strong>Interspeech</strong> and <strong>ICASSP</strong>, with additional work at <strong>ACM Multimedia</strong> and <strong>ISMIR</strong>. I received the <a href="#awards">2026 ASSTA New Researcher Award</a> and served as a <a href="#reviewer">reviewer for AAAI 2026</a>.</p>
     {% include academic-links.html %}
   </div>
 </section>
