@@ -115,7 +115,6 @@ selected: [biear, foa-journal, pawchorale, binaural]
   <h2>Contact</h2>
   <div class="contact-row">
     <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
-    <a href="mailto:{{ site.author.academic_email }}">{{ site.author.academic_email }}</a>
   </div>
   <div id="cv">{% include academic-links.html %}</div>
 </section>

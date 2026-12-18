@@ -311,6 +311,8 @@ html.academic {
   }
   .org {
     display: grid;
+    position: relative;
+    overflow: hidden;
     place-items: center;
     background: #fff;
     border: 1px solid #e3e8eb;
@@ -318,6 +320,15 @@ html.academic {
     width: 142px;
     height: 78px;
     img { width: 116px; height: 54px; object-fit: contain; display: block; }
+    // Keep the official Logi artwork intact and trim the outer margin in the card.
+    img[src$="/logitech-mint.png"] {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.5);
+    }
   }
   .row { display: flex; align-items: baseline; }
   .position-info {
