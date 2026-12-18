@@ -8,7 +8,7 @@
 
 title: "Hanyu Meng"
 name: "Hanyu Meng"
-description: "Audio AI and multimodal researcher at Logitech, London. Ph.D. in Speech Signal Processing, UNSW Sydney."
+description: "Audio AI and multimodal researcher at Logitech, London. Ph.D. in Electrical Engineering (Audio Signal Processing), UNSW Sydney."
 url: "https://hanyu-meng.github.io"
 repository: "Hanyu-Meng/hanyu-meng.github.io"
 
@@ -122,7 +122,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :  # Social media default site image
-og_description           : "Audio AI and multimodal researcher at Logitech, London. Ph.D. in Speech Signal Processing, UNSW Sydney."
+og_description           : "Audio AI and multimodal researcher at Logitech, London. Ph.D. in Electrical Engineering (Audio Signal Processing), UNSW Sydney."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
