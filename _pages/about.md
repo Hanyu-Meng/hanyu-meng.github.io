@@ -18,9 +18,10 @@ selected: [biear, foa-journal, pawchorale, binaural]
     <img src="{{ '/images/hanyu-meng.webp' | relative_url }}" alt="Hanyu Meng" width="800" height="808" fetchpriority="high">
   </div>
   <div class="bio">
-    <p>I develop <a href="#biear">bio-inspired models</a> for spatial audio, speech enhancement and target speaker extraction. I also study how sound can <a href="{{ '/publications/#matchcut' | relative_url }}">guide video editing</a> and how to <a href="#pawchorale">transcribe individual vocal parts</a> from choir recordings.</p>
-    <p>I have published <a href="{{ '/publications/' | relative_url }}">five first-author papers</a> across <strong>Interspeech</strong> and <strong>ICASSP</strong>, with additional publications at <strong>ACM Multimedia</strong> and <strong>ISMIR</strong>. I have served as a <a href="#reviewer">reviewer for AAAI 2026</a>, ICASSP, Interspeech and ISMIR.</p>
-    <p>I earned my Ph.D. in Electrical Engineering (Audio Signal Processing) from <a href="#education">UNSW Sydney</a> and received the <a href="#awards">2026 ASSTA New Researcher Award</a>.</p>
+    <p class="research-focus">I study how machines can follow one voice in a crowd or trace the alto line in a choir.</p>
+    <p>Drawing on human <a href="#biear">spatial hearing</a> and selective attention, I build models that locate speakers and isolate their voices in noise. I also work on <a href="{{ '/publications/#matchcut' | relative_url }}">audio-visual retrieval</a> and <a href="{{ '/publications/#choral' | relative_url }}">automatic music transcription</a>.</p>
+    <p>I have published <a href="{{ '/publications/' | relative_url }}">five first-author papers</a> across <strong>Interspeech</strong> and <strong>ICASSP</strong>, with additional work at <strong>ACM Multimedia</strong> and <strong>ISMIR</strong>. I served as a <a href="#reviewer">reviewer for AAAI 2026</a>.</p>
+    <p>I earned my Ph.D. in Electrical Engineering at <a href="#education">UNSW Sydney</a> and received the <a href="#awards">2026 ASSTA New Researcher Award</a>.</p>
     {% include academic-links.html %}
   </div>
 </section>

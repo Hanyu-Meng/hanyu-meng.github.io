@@ -168,7 +168,13 @@ html.academic {
     font-size: 1.045rem;
     letter-spacing: -.011em;
     line-height: 1.64;
-    p + p { margin-top: 10px; }
+    .research-focus {
+      font: 520 1.35em/1.32 var(--serif);
+      letter-spacing: -.025em;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+    p + p { margin-top: 10px; text-wrap: pretty; }
     a:not(.action) { font-weight: 570; }
   }
   .profiles, .resources { display: flex; flex-wrap: wrap; gap: 8px; }
