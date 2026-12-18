@@ -11,7 +11,7 @@ redirect_from:
 
 <section id="about" class="hm-section">
   <h2>About</h2>
-  <p class="lede">I received my Ph.D. in Speech Signal Processing from the University of New South Wales (UNSW), Sydney, and I now work at Logitech in London on video-conferencing audio AI and multimodal research and development. My research focuses on binaural and spatial hearing for machine listening, with an emphasis on computational auditory modelling and deep neural networks that emulate human auditory processing.</p>
+  <p class="lede">I received my Ph.D. in Electrical Engineering (Audio Signal Processing) from the University of New South Wales (UNSW), Sydney, and I now work at Logitech in London on video-conferencing audio AI and multimodal research and development. My research focuses on binaural and spatial hearing for machine listening, with an emphasis on computational auditory modelling and deep neural networks that emulate human auditory processing.</p>
   <div class="interest-grid">
     <article class="interest-card">
       <h3>Binaural and spatial hearing</h3>
@@ -37,8 +37,8 @@ redirect_from:
   <div class="timeline">
     <article class="tl-item">
       <div class="tl-top">
-        <h3>Ph.D. in Speech Signal Processing</h3>
-        <span class="tl-when">June 2022 – June 2026</span>
+        <h3>Ph.D. in Electrical Engineering (Audio Signal Processing)</h3>
+        <span class="tl-when">June 2022 – September 2026</span>
       </div>
       <p class="tl-org"><img src="/images/logos/UNSW.png" alt="" class="org-mark org-mark-wide"> University of New South Wales (UNSW), Sydney</p>
       <p>Thesis: <a href="https://zenodo.org/records/25384185/files/Hanyu_Meng_PhD_Thesis_2026_compressed.pdf"><em>Bio-Inspired Adaptive Audio Front-Ends for Robust Machine Hearing</em></a>.</p>
@@ -55,7 +55,7 @@ redirect_from:
         <span class="tl-when">July 2018 – May 2022</span>
       </div>
       <p class="tl-org"><img src="/images/logos/UNSW.png" alt="" class="org-mark org-mark-wide"> University of New South Wales (UNSW), Sydney</p>
-      <p>First Class Honours. Honours thesis: Singing Voice Separation by Embedding Accompaniment Repetitive Features into the Deep Neural Network. WAM: 85.77/100.</p>
+      <p>First Class Honours. Honours thesis: Singing Voice Separation by Embedding Accompaniment Repetitive Features into the Deep Neural Network. Supervisor: A/Prof. Vidhyasaharan Sethu. WAM: 85.77/100 (top 1%).</p>
     </article>
   </div>
 </section>
@@ -71,13 +71,21 @@ redirect_from:
       <p class="tl-org"><span class="org-mark org-mark-text" aria-hidden="true">L</span> Logitech · London, United Kingdom</p>
       <p>Video-conferencing audio AI and multimodal R&amp;D, covering multi-microphone/camera room audio processing, acoustic echo cancellation (AEC), beamforming, denoising, dereverberation, target speaker extraction, and low-latency streaming algorithms.</p>
     </article>
+    <article class="tl-item is-current">
+      <div class="tl-top">
+        <h3>Research Collaborator <span class="now">Present</span></h3>
+        <span class="tl-when">February 2026 – Present</span>
+      </div>
+      <p class="tl-org"><span class="org-mark org-mark-text" aria-hidden="true">G</span> Great Bay University · Guangdong, China</p>
+      <p>Mentor: Dr Yaolong Ju. Developing an end-to-end, part-aware transcription model for choral recordings with singing-voice assignment.</p>
+    </article>
     <article class="tl-item">
       <div class="tl-top">
         <h3>Research Scientist Intern</h3>
         <span class="tl-when">June 2026 – December 2026</span>
       </div>
-      <p class="tl-org"><img src="/images/logos/meta.jpg" alt="" class="org-mark"> Meta · Cambridge, United Kingdom</p>
-      <p>Worked on open-ear rendering methods to improve speech-in-noise listening.</p>
+      <p class="tl-org"><img src="/images/logos/meta.jpg" alt="" class="org-mark"> Meta Reality Labs, Audio Team · Cambridge, United Kingdom</p>
+      <p>Mentors: Dr Jesus M Alvarez and Dr Juan Azcarreta Ortiz. Worked on context-aware open-ear rendering (near-end listening enhancement) for conversational focus in Meta smart glasses.</p>
     </article>
     <article class="tl-item">
       <div class="tl-top">
@@ -314,7 +322,10 @@ redirect_from:
 <section id="awards" class="hm-section">
   <h2>Awards</h2>
   <ul class="award-list">
-    <li><span>The Australasian Speech Science and Technology Association (ASSTA) Conference Travel Awards</span><span class="award-year">2026</span></li>
+    <li><span>The Australasian Speech Science and Technology Association (ASSTA) New Researcher Award</span><span class="award-year">2026</span></li>
+    <li><span>The Australasian Speech Science and Technology Association (ASSTA) Conference Travel Award</span><span class="award-year">2026</span></li>
+    <li><span>ISMIR Travel Grant Award</span><span class="award-year">2026</span></li>
+    <li><span>ISMIR Financial Support Grant and Author Registration Waiver</span><span class="award-year">2026</span></li>
     <li><span>Asian Deans’ Forum 2025, The Rising Stars Women in Engineering Workshop</span><span class="award-year">2025</span></li>
     <li><span>IEEE Signal Processing Society Travel Grant for ICASSP 2025</span><span class="award-year">2025</span></li>
     <li><span>UNSW 3 Minute Thesis (3MT) Runner-up Prize, School of Electrical Engineering and Telecommunications</span><span class="award-year">2024</span></li>
@@ -351,16 +362,26 @@ redirect_from:
   <h2>Reviewer</h2>
   <div class="review-grid">
     <article class="interest-card">
-      <h3>Conferences</h3>
+      <h3>Journals</h3>
       <ul class="plain-list">
-        <li>ICASSP</li>
-        <li>Interspeech</li>
+        <li>IEEE/ACM Transactions on Audio, Speech, and Language Processing (TASLP), 2026</li>
+        <li>IEEE/ACM Transactions on Affective Computing (TAC), 2024</li>
       </ul>
     </article>
     <article class="interest-card">
-      <h3>Journals</h3>
+      <h3>Conferences and workshops</h3>
       <ul class="plain-list">
-        <li>IEEE Transactions on Affective Computing (TAC)</li>
+        <li>ICASSP, 2025–Present</li>
+        <li>Interspeech, 2025–Present</li>
+        <li>ISMIR, 2026</li>
+        <li>AAAI, 2026</li>
+        <li>IEEE Spoken Language Technology Workshop (SLT), 2026</li>
+      </ul>
+    </article>
+    <article class="interest-card">
+      <h3>Volunteer</h3>
+      <ul class="plain-list">
+        <li>Online volunteer for ISMIR 2024</li>
       </ul>
     </article>
   </div>
