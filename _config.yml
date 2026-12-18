@@ -8,20 +8,23 @@
 
 title: "Hanyu Meng"
 name: "Hanyu Meng"
-description: "PhD Candidate at The University of New South Wales"
+description: "Audio AI and multimodal researcher at Logitech, London. Ph.D. in Speech Signal Processing, UNSW Sydney."
 url: "https://hanyu-meng.github.io"
 repository: "Hanyu-Meng/hanyu-meng.github.io"
 
 author:
   avatar: "profile.jpg"
   name: "Hanyu Meng"
-  bio: "PhD Candidate at The University of New South Wales."
-  location: "Sydney, Australia"
-  employer: "The University of New South Wales"
+  bio: "Ph.D., UNSW Sydney"
+  role: "Audio AI & Multimodal R&D"
+  location: "London, United Kingdom"
+  employer: "Logitech"
   email: "menghanyu9886@gmail.com"
   github: "Hanyu-Meng"
   linkedin: "hanyu-meng"
   googlescholar: "https://scholar.google.com/citations?user=qZWRjmAAAAAJ&hl=zh-CN"
+  orcid: "https://orcid.org/0009-0004-6123-0587"
+  cv: "/files/Hanyu_Meng_CV.pdf"
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
@@ -29,7 +32,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  # github username is set above (do not repeat the key; YAML would override it)
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -43,7 +46,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  # linkedin username is set above (do not repeat the key; YAML would override it)
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -119,13 +122,18 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :  # Social media default site image
-og_description           :  # Social media default site image description
+og_description           : "Audio AI and multimodal researcher at Logitech, London. Ph.D. in Speech Signal Processing, UNSW Sydney."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Hanyu Meng"
+  links:
+    - "https://scholar.google.com/citations?user=qZWRjmAAAAAJ&hl=zh-CN"
+    - "https://orcid.org/0009-0004-6123-0587"
+    - "https://github.com/Hanyu-Meng"
+    - "https://www.linkedin.com/in/hanyu-meng/"
+    - "https://hanyu-meng.github.io/"
 
 
 # Analytics
