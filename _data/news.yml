@@ -1,0 +1,24 @@
+# Months refer to the event or release, not the paper acceptance date.
+- month: "2026-12"
+  text: >-
+    My [doctoral thesis](/thesis/) on bio-inspired machine hearing is now available on [Zenodo](https://zenodo.org/records/25384185).
+
+- month: "2026-11"
+  text: >-
+    I gave a [seminar on adaptive machine hearing](https://www.surrey.ac.uk/events/20261119-learning-listen-adaptive-machine-hearing-and-beyond) at the **University of Surrey**.
+
+- month: "2026-11"
+  text: >-
+    Our paper [Variable-Length Audio Fingerprinting](/publications/#fingerprint) appeared at **ACM Multimedia 2026**.
+
+- month: "2026-11"
+  text: >-
+    **ISMIR 2026** featured our paper [Beyond Piano](/publications/#velocity) and our dataset [PawChorale](#pawchorale) with 200 choral works (Late-Breaking/Demo).
+
+- month: "2026-09"
+  text: >-
+    [BiEAR](#biear) was selected for an [oral presentation](https://assta.org/Events/ASSTAwithinInterspeech2026) at **Interspeech 2026** in Sydney.
+
+- month: "2026-05"
+  text: >-
+    We published three papers at **ICASSP 2026** on [adaptive audio front ends](/publications/#apcen), [audio-visual retrieval](/publications/#matchcut) and [piano dynamics](/publications/#piano).

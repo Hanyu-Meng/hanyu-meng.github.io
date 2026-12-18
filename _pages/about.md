@@ -11,19 +11,29 @@ selected: [biear, foa-journal, pawchorale, binaural]
 <section id="about" class="intro" aria-labelledby="name">
   <div class="identity">
     <h1 id="name">{{ site.author.name }}</h1>
-    <p class="role">{{ site.author.role | escape | replace: "Multimodal AI", "Multimodal&nbsp;AI" }}</p>
     <p class="where"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{{ site.author.location }}</p>
   </div>
   <div class="portrait">
     <img src="{{ '/images/hanyu-meng.webp' | relative_url }}" alt="Hanyu Meng" width="800" height="808" fetchpriority="high">
   </div>
   <div class="bio">
-    <p class="research-focus">I study how machines can follow one voice in a crowd or trace the alto line in a choir.</p>
-    <p>Drawing on human <a href="#biear">spatial hearing</a> and selective attention, I build models that locate speakers and isolate their voices in noise. I also work on <a href="{{ '/publications/#matchcut' | relative_url }}">audio-visual retrieval</a> and <a href="{{ '/publications/#choral' | relative_url }}">automatic music transcription</a>.</p>
-    <p>I have published <a href="{{ '/publications/' | relative_url }}">five first-author papers</a> across <strong>Interspeech</strong> and <strong>ICASSP</strong>, with additional work at <strong>ACM Multimedia</strong> and <strong>ISMIR</strong>. I served as a <a href="#reviewer">reviewer for AAAI 2026</a>.</p>
-    <p>I earned my Ph.D. in Electrical Engineering at <a href="#education">UNSW Sydney</a> and received the <a href="#awards">2026 ASSTA New Researcher Award</a>.</p>
+    <p>I am a researcher working at the intersection of <strong>audio signal processing</strong>, <strong>multimodal AI</strong> and <strong>music technology</strong>. I received my Ph.D. in Electrical Engineering from <a href="#education">UNSW Sydney</a>, where I developed <a href="{{ '/thesis/' | relative_url }}">bio-inspired models for machine hearing</a>.</p>
+    <p>My research focuses on spatial audio, speech enhancement and target speaker extraction. Our <a href="#biear">BiEAR</a> study showed that adaptive binaural filtering improves speaker localisation in previously unseen rooms. I also work on <a href="{{ '/publications/#matchcut' | relative_url }}">audio-visual retrieval</a> and <a href="{{ '/publications/#choral' | relative_url }}">automatic music transcription</a>.</p>
+    <p>I have published <a href="{{ '/publications/' | relative_url }}">five first-author papers</a> across <strong>Interspeech</strong> and <strong>ICASSP</strong>, with additional work at <strong>ACM Multimedia</strong> and <strong>ISMIR</strong>. I received the <a href="#awards">2026 ASSTA New Researcher Award</a> and served as a <a href="#reviewer">reviewer for AAAI 2026</a>.</p>
     {% include academic-links.html %}
   </div>
+</section>
+
+<section id="news" class="block news" aria-labelledby="news-heading">
+  <h2 id="news-heading">News</h2>
+  <ul>
+    {% for item in site.data.news %}
+      <li>
+        <time datetime="{{ item.month }}">{{ item.month | append: '-01' | date: '%b %Y' }}</time>
+        {{ item.text | markdownify }}
+      </li>
+    {% endfor %}
+  </ul>
 </section>
 
 <section class="block featured" id="publications">
