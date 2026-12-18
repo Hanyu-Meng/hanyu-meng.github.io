@@ -18,7 +18,8 @@ selected: [biear, foa-journal, pawchorale, binaural]
   </div>
   <div class="bio">
     <p>I am a researcher working at the intersection of <strong>audio signal processing</strong>, <strong>multimodal AI</strong> and <strong>music technology</strong>. I received my Ph.D. in Electrical Engineering from <a href="#education">UNSW Sydney</a>, where I developed <a href="{{ '/thesis/' | relative_url }}">bio-inspired models for machine hearing</a>.</p>
-    <p>My research focuses on spatial audio, speech enhancement and target speaker extraction. Our <a href="#biear">BiEAR</a> study showed that adaptive binaural filtering improves speaker localisation in previously unseen rooms. I also work on <a href="{{ '/publications/#matchcut' | relative_url }}">audio-visual retrieval</a> and <a href="{{ '/publications/#choral' | relative_url }}">automatic music transcription</a>.</p>
+    <p>My research focuses on spatial audio, speech enhancement, target speaker extraction and music information retrieval. I am also interested in how <strong>full-duplex speech models</strong> can learn to handle interruptions and take turns naturally in multi-party conversations.</p>
+    <p>If you’re an AI researcher based in London, I’d love to <a href="mailto:{{ site.author.email }}?subject=Coffee%20chat%20in%20London">set up a coffee chat</a> and hear what you’re working on.</p>
     {% include academic-links.html %}
   </div>
 </section>
