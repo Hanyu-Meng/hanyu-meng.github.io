@@ -2,7 +2,7 @@
   {% for link in include.work.links %}
     {% assign label = link[0] %}
     {% case label %}
-      {% when "Paper" or "Zenodo PDF" %}{% assign icon = "fa-solid fa-file-pdf" %}
+      {% when "Paper" or "PDF" or "Zenodo PDF" %}{% assign icon = "fa-solid fa-file-pdf" %}
       {% when "arXiv" %}{% assign icon = "fa-solid fa-file-lines" %}
       {% when "DOI" %}{% assign icon = "fa-solid fa-link" %}
       {% when "Code" %}{% assign icon = "fa-brands fa-github" %}
