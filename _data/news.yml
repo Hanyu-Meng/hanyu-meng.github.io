@@ -1,6 +1,10 @@
 # Months refer to the event or release, not the paper acceptance date.
 - month: "2026-12"
   text: >-
+    My [interactive guide to Flow Matching for streaming speech restoration](/speech-restoration/) is available in Chinese.
+
+- month: "2026-12"
+  text: >-
     My [doctoral thesis](/thesis/) on bio-inspired machine hearing is now available on [Zenodo](https://zenodo.org/records/25384185).
 
 - month: "2026-11"

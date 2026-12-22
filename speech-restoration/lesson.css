@@ -1,0 +1,140 @@
+#lesson {
+  --rust: #a44b22;
+  --wash: #fae8d9;
+  --axis: #526777;
+  --copy: clamp(1rem, .93rem + .22vw, 1.1rem);
+  font: 400 var(--copy)/1.92 var(--sans), "PingFang SC", "Microsoft YaHei", sans-serif;
+  overflow-wrap: anywhere;
+  padding-bottom: 3rem;
+  font-variant-numeric: tabular-nums;
+}
+[data-theme="dark"] #lesson { --rust: #ffb07d; --wash: #472f22; --axis: #abc5cf; }
+#lesson * { box-sizing: border-box; }
+#lesson .opening, #lesson .row, #lesson .bench, #lesson .study {
+  display: grid;
+  gap: clamp(2rem, 5vw, 5rem);
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  align-items: center;
+}
+#lesson .opening { padding: clamp(3rem,6vw,5.4rem) 0; }
+#lesson h1, #lesson h2, #lesson h3 { font-family: inherit; font-weight: 650; line-height: 1.34; letter-spacing: -.03em; text-wrap: balance; }
+#lesson h1 { font-size: clamp(2.2rem,4.16vw,3.3rem); letter-spacing:0; }
+#lesson h1 span { display:block; line-height: 1.23; margin:.08em 0 .52em; color:var(--accent); font-size:1.04em; letter-spacing:0; }
+#lesson h2 { font-size: clamp(1.62rem, 2.65vw, 2.2rem); }
+#lesson h3 { margin: 1.8em 0 .64em; font-size:1.19em; }
+#lesson .lead > p { max-width: 23em; }
+#lesson nav, #lesson .controls, #lesson .legend, #lesson .field figcaption, #lesson .knobs label {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap: .45rem 1rem;
+}
+#lesson nav { margin-top:1.75rem; justify-content:flex-start; font-size:.94rem; font-weight:570; gap:.35rem 1.16rem; }
+#lesson nav a, #lesson .jump { border-bottom:1px solid var(--strong-rule); }
+#lesson figure { padding:0; margin:0; min-width:0; display:block; }
+#lesson figcaption { font:inherit; color:var(--text); margin:0; text-align:left; line-height:1.65; }
+#lesson .field, #lesson .lab { background:var(--soft); padding:clamp(1.15rem,2.45vw,2.1rem); border-radius:6px; }
+#lesson .field figcaption span, #lesson .caption { font-size:.88rem; color:var(--muted); line-height:1.7; }
+#lesson svg { display:block; width:100%; height:auto; margin: .8rem 0; overflow:visible; }
+#lesson svg text { fill:var(--axis); font: 17px var(--sans); }
+#lesson .grid { stroke:var(--strong-rule); stroke-width:1; }
+#lesson .tangent { stroke:var(--muted); stroke-width:1.6; opacity:.46; stroke-linecap:round; }
+#lesson .solution { stroke:var(--rust); stroke-width:3.4; stroke-dasharray:6 5; }
+#lesson .truth { fill:var(--rust); }
+#lesson .trace { stroke:var(--accent); stroke-width:3.6; stroke-linejoin:round; }
+#lesson .point { fill:var(--accent); stroke:var(--paper); stroke-width:1.5; }
+@media (prefers-reduced-motion: no-preference) {
+  #lesson .trace { stroke-dasharray:1; animation:trace-in .34s ease-out; }
+  @keyframes trace-in { from {stroke-dashoffset:1} to {stroke-dashoffset:0} }
+}
+#lesson .legend { font-size:.91rem; gap:.2rem .64rem; justify-content:space-around; }
+#lesson .legend b { font-size:1.12em; }
+#lesson .approx { color:var(--accent); }
+#lesson .exact, #lesson .over { color:var(--rust); }
+#lesson .legend span::before { content:""; display:inline-block; width:1.3rem; vertical-align:middle; border-top:.18rem solid; margin-right:.4rem; }
+#lesson .legend .exact::before { border-top-style:dashed; }
+#lesson .controls { margin:1.1rem 0 .65rem; font-size:.95rem; font-weight:550; }
+#lesson .seg { display:flex; gap:3px; background:var(--paper); border-radius:6px; padding:3px; }
+#lesson button, #lesson select { min-height:42px; min-width:42px; text-align:center; border-radius:4px; cursor:pointer; line-height:1.3; }
+#lesson .seg button { font:550 1.04rem var(--sans); min-width:clamp(42px,4.4vw,3.35rem); }
+#lesson button:hover { background:var(--tint); }
+#lesson button[aria-pressed=true] { color:var(--paper); background:var(--accent); }
+#lesson .row, #lesson .study { grid-template-columns:minmax(0,3fr) minmax(0,7fr); align-items:start; }
+#lesson .row { padding:clamp(2rem,4.4vw,3.6rem) 0; border-top:1px solid var(--rule); }
+#lesson .row > div, #lesson .study > div { max-width: 41em; }
+#lesson p + p, #lesson .caption, #lesson .jump, #lesson details, #lesson details[open] p { margin-top: 1em; }
+#lesson .formula { padding:.85rem 1.15rem; line-height:1.9; color:var(--ink); border-left:3px solid var(--accent); background:var(--soft); font-size:1.15em; }
+#lesson .formula, #lesson .math, #lesson i { font-family:var(--serif); }
+#lesson .formula sub, #lesson .math sup { font-size:.75em; }
+#lesson .row a, #lesson .study a { font-weight:550; text-decoration:underline; text-decoration-color:var(--strong-rule); text-underline-offset:.22em; }
+#lesson a:hover { text-decoration-color:currentColor; }
+#lesson .row .jump { display:inline-block; font-size:.92rem; text-decoration:none; }
+#lesson summary { color:var(--accent); font-weight:600; line-height:1.62; padding:.45em 0; }
+#lesson details { border-block:1px solid var(--rule); padding:.46em 0; }
+#lesson details[open] p { padding-bottom:.8em; font-size:.95em; }
+#lesson .lab { margin:1.35rem 0 4rem; padding:clamp(1.5rem,4vw,3.6rem); }
+#lesson .delay-key { font-size:.85rem; color:var(--muted); display:flex; gap:1em; flex-wrap:wrap; margin-bottom:1em; }
+#lesson .delay-key span::before { content:""; display:inline-block; width:.88rem; height:.88rem; border:1px solid var(--strong-rule); margin-right:.35rem; vertical-align:-.1em; background:var(--tint); }
+#lesson .delay-key span:nth-child(2)::before { background:var(--wash); }
+#lesson .delay-key span:nth-child(3)::before { background:var(--strong-rule); }
+#lesson .lab h2 { margin-bottom:.55em; }
+#lesson .bench { grid-template-columns: minmax(0,3fr) minmax(0,7fr); margin: 1.8rem 0; }
+#lesson .knobs { font-size:.96rem; }
+#lesson .knobs label { font-weight:560; }
+#lesson output { color:var(--accent); font-weight:650; }
+#lesson input[type="range"] { margin:.16rem 0 .85rem; width:100%; cursor:pointer; height:1.8rem; accent-color:var(--accent); appearance:auto; }
+#lesson select { background:var(--paper); border:1px solid var(--strong-rule); width:5.2rem; appearance:auto; }
+#lesson #restore { color:var(--accent); margin-top:1rem; border:1px solid var(--strong-rule); padding:0 1rem; }
+#lesson .base { fill:var(--tint); }
+#lesson .future { fill:var(--wash); }
+#lesson .work { fill:var(--strong-rule); }
+#lesson .waveform { stroke:var(--ink); stroke-width:1.25; }
+#lesson .split { stroke:var(--muted); stroke-dasharray:4 4; }
+#lesson .finish { stroke:var(--rust); stroke-width:2.4; }
+#lesson svg text.delivery { fill:var(--rust); font-weight:650; }
+#lesson .calc { font-weight:600; color:var(--ink); }
+#lesson #sustain { margin-top:.35rem; font-size:.95em; }
+#lesson .reading { padding:clamp(2.5rem,6vw,5rem) 0 2rem; }
+#lesson .reading > h2 { font-size:clamp(2rem,4vw,3.2rem); margin-bottom:.4em; }
+#lesson .reading > p { margin:0 0 1.8em; }
+#lesson .study { padding:2em 0; border-top:1px solid var(--rule); }
+#lesson .study h3 { font-size:clamp(1.2rem,2vw,1.5rem); margin:0; }
+#lesson code { font:.9em ui-monospace,monospace; background:var(--soft); color:var(--ink); padding:.1em .24em; }
+@media (max-width:940px) {
+  #lesson .opening { grid-template-columns: minmax(0, 1fr); gap:1.85rem; }
+  #lesson .lead > p { max-width:38em; }
+  #lesson .field { width:100%; max-width:620px; justify-self:center; }
+  #lesson .bench { grid-template-columns:minmax(0,1fr); gap:1rem; }
+  #lesson .knobs { max-width:30rem; }
+}
+@media (max-width:720px) {
+  #lesson .row, #lesson .study { grid-template-columns:minmax(0,1fr); gap:1rem; }
+  #lesson h2 br, #lesson h3 br { display:none; }
+  #lesson .opening { padding:2.3rem 0; }
+  #lesson nav { font-size:.9rem; gap:.5rem .85rem; margin-top:1.25rem; }
+  #lesson .field, #lesson .lab { padding:1.1rem; }
+  #lesson .seg { width:100%; }
+  #lesson .seg button { flex:1; }
+  #lesson .lab { margin:.5rem 0 2rem; }
+  #lesson .formula { font-size:1.07em; padding:.6rem .8rem; }
+}
+@media (max-width:520px) {
+  #lesson .field, #lesson .lab { width:calc(100% + 1.4rem); margin-inline:-.7rem; }
+  #lesson svg text { font-size:21px; }
+  #lesson .legend { font-size:.8rem; }
+  #lesson .legend span::before { width:.85rem; margin-right:.28rem; }
+  #lesson .caption { font-size:.86rem; }
+  #lesson h1 { font-size:clamp(1.95rem,8.6vw,2.42rem); }
+}
+@media (max-width:380px) {
+  #lesson nav { gap:.4rem .66rem; font-size:.82rem; }
+  #lesson .field figcaption span { font-size:.78rem; }
+  #lesson .legend { gap:.35rem; font-size:.74rem; }
+  #lesson .seg button { min-width:38px; }
+}
+@media print {
+  #lesson .opening, #lesson .row, #lesson .study { display:block; padding:1rem 0; }
+  #lesson .field, #lesson .lab { break-inside: avoid; }
+  #lesson nav, #lesson .jump, #lesson #restore { display:none; }
+}
